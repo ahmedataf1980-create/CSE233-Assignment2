@@ -1,0 +1,9 @@
+1. Code Explanation:
+- The fork() example creates a new process (child) distinct from the parent.
+- file1.c and file2.c demonstrate linking: code defined in one file is used in another.
+
+2. Job of the Linker:
+The Linker combines multiple object files into a single executable, resolving references between them (like connecting the hello() call in file2 to its code in file1).
+
+3. Job of the Loader:
+The Loader loads the executable into memory (RAM) and resolves dynamic libraries so the CPU can execute the program.
